@@ -1,6 +1,6 @@
-# Segundo cérebro de lógica de programação com NotebookLM
+# 🧠 Segundo cérebro de lógica de programação com NotebookLM
 
-## Objetivo do projeto
+## 🎯 Objetivo do projeto
 
 Este repositório foi criado durante o bootcamp Lupo: Primeiros passos com IA da DIO com o objetivo de organizar meus estudos de lógica de programação usando o NotebookLM como ferramenta de apoio.
 
@@ -8,7 +8,7 @@ Escolhi trabalhar com esse tema porque estou iniciando na área de tecnologia e 
 
 A proposta deste projeto foi transformar os conteúdos estudados em um material organizado para facilitar minha aprendizagem, revisão e acompanhamento da minha evolução nessa essa fase inicial na programação.
 
-## Fontes utilizadas nos estudos
+## 📚 Fontes utilizadas nos estudos
 
 Para organizar este material de estudos sobre lógica de programação, utilizei algumas fontes introdutórias confiáveis que me ajudaram a entender melhor os conceitos fundamentais durante o meu processo de aprendizagem.
 
@@ -28,7 +28,7 @@ https://www.kufunda.net/publicdocs/Entendendo%20Algoritmos%20Um%20guia%20ilustra
 
 Além dessas fontes principais, também utilizei outras referências complementares, como plataformas educacionais, documentações técnicas e apostilas introdutórias. Todos esses materiais foram organizados dentro do NotebookLM para facilitar a revisão dos conteúdos e apoiar minha compreensão dos conceitos básicos de lógica de programação durante os estudos.
 
-## Evidências do uso do NotebookLM
+## 🔬 Evidências do uso do NotebookLM
 
 Além dos resumos em texto, também utilizei outros recursos da ferramenta que ajudaram bastante no processo de estudo:
 
@@ -52,9 +52,9 @@ assets/glossario-logica-programacao.pdf
 
 Esses materiais me ajudaram principalmente a visualizar melhor os conteúdos e revisar os conceitos de forma mais prática durante o aprendizado.
 
-## Testes de prompts e aprendizados durante o processo
+## 💡 Testes de prompts e aprendizados durante o processo
 
-Durante o desenvolvimento deste material no NotebookLM, utilizei prompts estratégicos
+Durante o desenvolvimento deste material no NotebookLM, utilizei prompts estratégicos.
 Um exemplo de prompt utilizado foi:
 
 Prompt:
@@ -91,7 +91,7 @@ Para melhorar isso, comecei a ajustar os prompts para pedir explicações mais s
 
 Esse processo me ajudou a perceber a importância de fazer perguntas mais direcionadas ao utilizar ferramentas de IA como apoio nos estudos.
 
-## Miniguia de Estudo
+## 📖 Miniguia de Estudo
 
 Neste miniguia organizei alguns dos principais conceitos que estudei sobre lógica de programação com ajuda do NotebookLM. A ideia foi deixar um material simples para revisão rápida e para acompanhar minha evolução enquanto estou aprendendo.
 
@@ -125,7 +125,7 @@ Erros de sintaxe acontecem quando o código é escrito fora das regras da lingua
 
 Erros lógicos acontecem quando o código roda, mas o resultado não sai como esperado por causa do raciocínio usado na solução.
 
-Erros comuns de iniciantes
+Erros comuns de iniciantes ⚠️
 
 Algumas dificuldades que percebi durante o estudo foram:
 
@@ -164,7 +164,7 @@ Erro lógico
 Erro no raciocínio da solução mesmo com o código executando.
 
 
-### Prompts que usei para revisar os conteúdos
+### 💬 Prompts que usei para revisar os conteúdos
 
 Alguns prompts que me ajudaram bastante durante os estudos e podem ser usados novamente para revisar:
 
