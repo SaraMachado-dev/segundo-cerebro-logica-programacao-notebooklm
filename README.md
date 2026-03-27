@@ -28,6 +28,30 @@ https://www.kufunda.net/publicdocs/Entendendo%20Algoritmos%20Um%20guia%20ilustra
 
 Além dessas fontes principais, também utilizei outras referências complementares, como plataformas educacionais, documentações técnicas e apostilas introdutórias. Todos esses materiais foram organizados dentro do NotebookLM para facilitar a revisão dos conteúdos e apoiar minha compreensão dos conceitos básicos de lógica de programação durante os estudos.
 
+## Evidências do uso do NotebookLM
+
+Além dos resumos em texto, também utilizei outros recursos da ferramenta que ajudaram bastante no processo de estudo:
+
+- mapa mental com organização dos principais conceitos
+- resumo em áudio para revisão rápida
+- resumo em vídeo explicativo
+- relatório automático em formato de glossário
+
+Mapa mental gerado durante os estudos:
+
+![Mapa mental NotebookLM](assets/mapa-mental-logica.png)
+
+Áudio de revisão:
+assets/resumo-audio-notebooklm.mp3
+
+Vídeo explicativo:
+assets/resumo-video-notebooklm.mp4
+
+Relatório em formato de glossário:
+assets/glossario-logica-programacao.pdf
+
+Esses materiais me ajudaram principalmente a visualizar melhor os conteúdos e revisar os conceitos de forma mais prática durante o aprendizado.
+
 ## Testes de prompts e aprendizados durante o processo
 
 Durante o desenvolvimento deste material no NotebookLM, utilizei prompts estratégicos
